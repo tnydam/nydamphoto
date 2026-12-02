@@ -2,6 +2,27 @@
 
 <html lang="en">
 <head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZNM8K2LKRQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZNM8K2LKRQ');</script>
+<!-- Microsoft Clarity -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zmo04f2mei");</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1967863120494016');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" src="https://www.facebook.com/tr?id=1967863120494016&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<!-- End Meta Pixel Code -->
+
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Senior Year Story | Austin Senior Photography | Nydam Photography</title>
@@ -737,5 +758,5 @@ main{font-size:20px;line-height:1.55} main .section{padding:40px 0!important} ma
       io.observe(target);
     })();
   </script>
-<script>const bookingForm=document.querySelector('.inquire-form');bookingForm.addEventListener('submit',async function(e){e.preventDefault();const btn=bookingForm.querySelector('button[type=submit]'),status=document.getElementById('booking-status'),method=bookingForm.elements.payment_method.value,id=document.getElementById('order-id');if(!id.value)id.value='SYS-'+Date.now().toString(36).toUpperCase();btn.disabled=true;status.textContent='Saving your reservation request…';try{const r=await fetch(bookingForm.action,{method:'POST',body:new FormData(bookingForm),headers:{Accept:'application/json'}});if(!r.ok)throw Error('Submission failed');const panel=document.getElementById('payment-panel'),link=document.getElementById('payment-link'),instructions=document.getElementById('payment-instructions');panel.hidden=false;link.hidden=method==='zelle';if(method==='card'){const u=new URL('https://buy.stripe.com/6oU8wQ6CPaS5cdX0qfdjO08');u.searchParams.set('client_reference_id',id.value);u.searchParams.set('prefilled_email',bookingForm.elements.email.value);link.href=u.href;link.textContent='Pay by Card';instructions.textContent='Your request is saved. Complete your retainer payment by card.';}else if(method==='zelle'){instructions.textContent='Send $535.84 via Zelle to nydamphotography. Verify the recipient is Nydam Photography. Include reference '+id.value;}else{link.href='https://account.venmo.com/u/nydamphotographyllc';link.textContent='Open Venmo';instructions.textContent='Send $546.32 to @nydamphotographyllc. Include reference '+id.value;}status.textContent='Reservation request received. Payment has not yet been confirmed.';panel.scrollIntoView({behavior:'smooth'});}catch(err){status.textContent='We could not save your request. Please try again or contact us directly.';btn.disabled=false;}});</script></body>
+<script>const bookingForm=document.querySelector('.inquire-form');bookingForm.addEventListener('submit',async function(e){e.preventDefault();const btn=bookingForm.querySelector('button[type=submit]'),status=document.getElementById('booking-status'),method=bookingForm.elements.payment_method.value,id=document.getElementById('order-id');if(!id.value)id.value='SYS-'+Date.now().toString(36).toUpperCase();btn.disabled=true;status.textContent='Saving your reservation request…';try{const r=await fetch(bookingForm.action,{method:'POST',body:new FormData(bookingForm),headers:{Accept:'application/json'}});if(!r.ok)throw Error('Submission failed');if(typeof fbq==='function')fbq('track','Lead');if(typeof gtag==='function')gtag('event','generate_lead');const panel=document.getElementById('payment-panel'),link=document.getElementById('payment-link'),instructions=document.getElementById('payment-instructions');panel.hidden=false;link.hidden=method==='zelle';if(method==='card'){const u=new URL('https://buy.stripe.com/6oU8wQ6CPaS5cdX0qfdjO08');u.searchParams.set('client_reference_id',id.value);u.searchParams.set('prefilled_email',bookingForm.elements.email.value);link.href=u.href;link.textContent='Pay by Card';instructions.textContent='Your request is saved. Complete your retainer payment by card.';}else if(method==='zelle'){instructions.textContent='Send $535.84 via Zelle to nydamphotography. Verify the recipient is Nydam Photography. Include reference '+id.value;}else{link.href='https://account.venmo.com/u/nydamphotographyllc';link.textContent='Open Venmo';instructions.textContent='Send $546.32 to @nydamphotographyllc. Include reference '+id.value;}status.textContent='Reservation request received. Payment has not yet been confirmed.';panel.scrollIntoView({behavior:'smooth'});}catch(err){status.textContent='We could not save your request. Please try again or contact us directly.';btn.disabled=false;}});</script></body>
 </html>
