@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Austin Children’s Portraits | Little Expressions</title><meta content="Expressive children’s portraits for Greater Austin families. Individual and sibling mini sessions for ages 3–10, photographed in Hutto, Texas. Book your session." name="description"/><meta content="index,follow" name="robots"/><link href="https://nydamphoto.com/little-expressions/" rel="canonical"/><meta content="website" property="og:type"/>
+<html lang="en"><head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZNM8K2LKRQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZNM8K2LKRQ');</script>
+<!-- Microsoft Clarity -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zmo04f2mei");</script>
+
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Austin Children’s Portraits | Little Expressions</title><meta content="Expressive children’s portraits for Greater Austin families. Individual and sibling mini sessions for ages 3–10, photographed in Hutto, Texas. Book your session." name="description"/><meta content="index,follow" name="robots"/><link href="https://nydamphoto.com/little-expressions/" rel="canonical"/><meta content="website" property="og:type"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="Nydam Photography" property="og:site_name"/>
 <meta content="Austin Children’s Portraits | Little Expressions" property="og:title"/>
@@ -698,6 +705,7 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
   }));
   document.getElementById('booking-payment-close').addEventListener('click',()=>paymentDialog.close());
   paymentDialog.addEventListener('click',event=>{if(event.target===paymentDialog)paymentDialog.close();});
+  ['gift-card','gift-venmo'].forEach(id=>get(id).addEventListener('click',()=>{if(!orderSubmitted||get(id).hidden)return;if(typeof fbq==='function')fbq('track','InitiateCheckout',{currency:'USD',content_name:'Little Expressions gift certificate'});if(typeof gtag==='function')gtag('event','begin_checkout',{currency:'USD'});}));
   update();
 })();
 
