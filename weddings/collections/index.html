@@ -298,6 +298,14 @@ fbq('track', 'PageView');
 @media(max-width:760px){.c-hero{grid-template-columns:1fr}.c-hero>img{max-height:540px}.c-hero>.wrap{padding:36px 22px}}
 </style>
 <style>.coll-addon-link{display:block;width:fit-content;margin-top:14px;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:#806025;text-decoration:underline;text-underline-offset:4px}#add-ons{scroll-margin-top:135px}</style>
+<style>
+.c-hero{display:block;position:relative;padding:clamp(100px,14vw,220px) 0;background:#211d18;min-height:clamp(440px,56.25vw,780px)}
+.c-hero>img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 60%}
+.c-hero::after{display:block;background:linear-gradient(180deg,rgba(20,17,13,.42),rgba(20,17,13,.62))}
+.c-hero>.wrap{position:relative;z-index:1;max-width:900px;padding:24px 28px}
+@media(max-width:760px){.c-hero{min-height:460px;padding:75px 0}.c-hero>img{max-height:none;object-position:center 65%}}
+.coll-img:has(img[src$="collections-sunset.jpg"]){aspect-ratio:auto}.coll-img img[src$="collections-sunset.jpg"]{height:auto;object-fit:contain}
+</style>
 </head>
 <body>
 <!-- COMPLIMENTARY SESSION PROMO BAR -->
@@ -327,7 +335,7 @@ fbq('track', 'PageView');
      WIDE shot with real depth: a ceremony, a venue, a reception room — any face small
      relative to the whole frame. -->
 <section aria-label="Wedding Collections" class="c-hero">
-<img alt="Bride and groom looking at each other beneath a Texas sunset" loading="eager" src="/weddings/collections/collections-sunset.jpg"/>
+<img alt="Outdoor wedding ceremony in a lush garden courtyard framed by trees" loading="eager" src="/weddings/collections/collections-garden-hero.jpg"/>
 <div class="wrap">
 <span class="eyebrow">Wedding Collections</span>
 <h1>Austin Wedding Photography Packages</h1>
@@ -432,7 +440,7 @@ fbq('track', 'PageView');
 </div>
 </article>
 <article class="coll-block">
-<div class="coll-img"><img alt="Intimate wedding photography by Nydam Photography" loading="lazy" src="/coll-signature.jpg"/></div>
+<div class="coll-img"><img alt="Bride and groom looking at each other beneath a Texas sunset" loading="lazy" src="/weddings/collections/collections-sunset.jpg"/></div>
 <div class="coll-text">
 <div class="coll-block-kicker">For intimate weddings, elopements, and celebrations centered around a few meaningful hours.</div>
 <h3>Essential Collection</h3>
