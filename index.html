@@ -847,7 +847,7 @@ html{scroll-padding-top:90px}#contact{scroll-margin-top:12px}.nav-logo{white-spa
 <section aria-labelledby="contact-h2" class="section contact" id="contact">
 <div class="wrap">
 <div class="contact-grid">
-<div class="contact-intro">
+<div class="contact-intro" id="send-a-message">
 <span class="eyebrow">Send a Message</span>
 <h2 id="contact-h2">We'd love to hear about your day.</h2>
 <p>Tell us a little about what you're planning, and we'll be in touch — usually within a day or two. No pressure, just a conversation.</p>
@@ -973,7 +973,18 @@ html{scroll-padding-top:90px}#contact{scroll-margin-top:12px}.nav-logo{white-spa
     return false;
   }
 </script>
-<script>function alignContact(){if(location.hash==='#contact'){document.getElementById('contact').scrollIntoView({block:'start',behavior:'instant'});}}window.addEventListener('load',alignContact);window.addEventListener('hashchange',alignContact);window.addEventListener('pageshow',alignContact);</script><script>
+<script>
+(function(){
+  var hashes=['#contact','#contact-h2','#send-a-message'];
+  var observer, timer;
+  function stop(){if(observer){observer.disconnect();observer=null;}clearTimeout(timer);}
+  function align(){if(hashes.indexOf(location.hash)===-1)return;var target=document.getElementById('send-a-message');if(target)target.scrollIntoView({block:'start',behavior:'instant'});}
+  function start(){stop();if(hashes.indexOf(location.hash)===-1)return;align();if('ResizeObserver' in window){observer=new ResizeObserver(align);observer.observe(document.querySelector('main'));}timer=setTimeout(stop,5000);}
+  window.addEventListener('load',start);window.addEventListener('pageshow',start);window.addEventListener('hashchange',start);
+  if(document.fonts)document.fonts.ready.then(function(){if(observer)align();});
+  ['wheel','touchstart','pointerdown','keydown'].forEach(function(type){window.addEventListener(type,stop,{passive:true});});
+})();
+</script><script>
 (function(){const service=new URLSearchParams(location.search).get("service");const select=document.getElementById("svc");if(service && select && Array.from(select.options).some(o=>o.value===service)){select.value=service;}})();
 </script></body>
 </html>
