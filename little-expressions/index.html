@@ -471,7 +471,7 @@ main h2{font-size:clamp(26px,3.4vw,38px)}
 @media(max-width:1100px){.site-header .nav-links,.site-header .nav-links.open{width:100%;border-top:1px solid var(--line)!important;padding:4px 0!important}}
 .family-inline-link{color:#94651f;text-decoration:underline;text-underline-offset:3px;font-weight:500}
 .family-inline-link:hover{color:#614012}
-#gift-delivery-form{margin:24px 0}#gift-buyer,#gift-email{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);background:#fffdfa;font:16px var(--sans)}#gift-delivery-form>label:not(.gift-check){display:block;margin:12px 0 5px}#gift-submit:disabled{opacity:.65;cursor:default}#gift-payment>.gift-check{display:flex;gap:10px;align-items:flex-start;margin:16px 0}#gift-payment [hidden]{display:none!important}#gift-delivery-form .gift-check{display:flex;align-items:flex-start;gap:10px;margin:16px 0;cursor:pointer}#gift-printed{accent-color:#865a20;margin-top:5px}#gift-address{border:1px solid var(--line);padding:16px;margin:12px 0;min-width:0}#gift-address[hidden]{display:none!important}#gift-address label{display:block;margin:12px 0 5px}#gift-address input{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);background:#fffdfa;font:16px var(--sans)}#gift-address .btn{margin-top:12px}#gift-address p{margin-top:12px}</style>
+#gift-delivery-form{margin:24px 0}#gift-buyer,#gift-email,#gift-recipient,#gift-from{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);background:#fffdfa;font:16px var(--sans)}#gift-delivery-form>label:not(.gift-check){display:block;margin:12px 0 5px}#gift-submit:disabled{opacity:.65;cursor:default}#gift-payment>.gift-check{display:flex;gap:10px;align-items:flex-start;margin:16px 0}#gift-payment [hidden]{display:none!important}#gift-delivery-form .gift-check{display:flex;align-items:flex-start;gap:10px;margin:16px 0;cursor:pointer}#gift-printed{accent-color:#865a20;margin-top:5px}#gift-address{border:1px solid var(--line);padding:16px;margin:12px 0;min-width:0}#gift-address[hidden]{display:none!important}#gift-address label{display:block;margin:12px 0 5px}#gift-address input{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);background:#fffdfa;font:16px var(--sans)}#gift-address .btn{margin-top:12px}#gift-address p{margin-top:12px}</style>
 <style>
 .site-header .nav-links a.nav-highlight{color:#C9943A!important;font-weight:500}
 @media(min-width:1101px){.site-header .nav-links{gap:clamp(10px,1.25vw,22px);font-size:12px}}
@@ -483,7 +483,7 @@ fbq('init','1967863120494016');
 fbq('track','PageView');
 </script>
 <!-- End Meta Pixel Code -->
-</head><body>
+<script>if(new URLSearchParams(location.search).get("redeem")==="1")location.replace("/little-expressions/redeem/");</script></head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1967863120494016&amp;ev=PageView&amp;noscript=1"></noscript>
 <header class="site-header">
 <div class="wrap nav">
@@ -516,7 +516,7 @@ fbq('track','PageView');
 <section class="section" id="siblings"><div class="sectionhead"><p class="eyebrow">Different personalities. One beautiful bond.</p><h2>Portraits for <em>brothers &amp; sisters.</em></h2><p>More than one child? Choose individual portraits of each, with sibling portraits together included, or one collection devoted entirely to them together.</p><div class="sibling-choices"><div><h3>Each child, and all of them together</h3><p>Choose one collection per child. We photograph their individual expressions, then bring them together for sibling portraits at no additional charge. Each child receives their own collage.</p><a class="btn outline" data-sibling-choice="individual" href="#reserve">Choose individual + sibling portraits</a></div><div><h3>Just the siblings together</h3><p>Want to remember them as a little team? Choose one collection for the group, with portraits of the children together only—no individual portraits.</p><a class="btn outline" data-sibling-choice="together" href="#reserve">Choose sibling portraits only</a></div></div></div></section><section class="section booking" id="reserve"><div><p class="eyebrow">When you’re ready</p><h2>Keep this version<br/><em>of them close.</em></h2><p>Choose your collection, number of children, and portrait experience to see available dates.</p><p class="small">Session location: 124 Blanco Drive, Hutto, TX · Times shown in Central Time.</p></div><div class="bookingbox"><label for="package">YOUR COLLECTION</label><select id="package"><option value="mini">Mini—$175 + tax / child</option><option selected="" value="signature">Signature—$249 + tax / child</option><option value="all">All Expressions—$349 + tax / child</option></select><label for="children-count">NUMBER OF CHILDREN</label><select id="children-count"><option value="1">1 child</option><option value="2">2 children</option><option value="3">3 children</option></select><div id="portrait-type-wrap"><label for="portrait-type">PORTRAIT EXPERIENCE</label><select id="portrait-type"><option value="individual">Individual portraits + sibling portraits together</option><option value="together">Siblings together only—one collection for the group</option></select></div><p id="inclusions"></p><dl><div><dt>Total due at booking<sup><a aria-label="Read payment options and total details" href="#booking-payment-note">*</a></sup></dt><dd id="total"></dd></div></dl><p class="small" id="booking-sibling-note">For individual portraits of siblings, select one collection per child. Their portraits together are included at no additional charge.</p><p class="small" id="booking-payment-note">*Estimated card total includes 8.25% Texas sales tax and standard processing fees. Calendly confirms the final card amount. Prefer <button class="payment-text-link" data-booking-pay="zelle" type="button">Zelle</button> or <button class="payment-text-link" data-booking-pay="venmo" type="button">Venmo</button>? See your total and payment details. Full payment is required to confirm a session.</p><div id="booking-state" role="status"></div><a class="btn" hidden="" id="checkout">Reserve your session ↗</a><a class="btn outline" href="https://nydamphoto.com/?service=Little%20Expressions#contact" id="waitlist-link">Can’t find your perfect date? Ask us ↗</a><a class="btn outline" hidden="" id="enquire">Ask about available dates ↗</a><a class="btn outline" hidden="" href="https://nydamphoto.com/?service=Little%20Expressions#contact" id="sibling-enquiry">Ask about sibling sessions ↗</a><p class="small">Your appointment is confirmed by the booking provider after successful payment. No card details are collected on this page.</p></div></section><dialog aria-labelledby="booking-payment-title" class="booking-payment-dialog" id="booking-payment-dialog"><div class="booking-payment-inner"><button aria-label="Close payment details" class="booking-payment-close" id="booking-payment-close" type="button">×</button><p class="eyebrow">Little Expressions</p><h2 id="booking-payment-title">Your payment details</h2><p id="booking-payment-selection"></p><div class="gift-total"><span id="booking-payment-method-label">Zelle total</span><strong id="booking-payment-amount"></strong><small id="booking-payment-breakdown"></small></div><div id="booking-payment-instructions"></div><a class="btn" hidden="" href="https://account.venmo.com/u/nydamphotographyllc" id="booking-payment-venmo-link" rel="noopener noreferrer" target="_blank">Continue to Venmo ↗</a><p class="small">A payment does not automatically reserve an appointment. Please contact us to coordinate your session before sending payment.</p></div></dialog><section aria-labelledby="gift-heading" class="section gift-section" id="gift-certificates">
 <div class="gift-story">
 <p class="eyebrow">A gift from <strong>Little Expressions</strong></p>
-<h2 id="gift-heading"><strong>Little Expressions Gift Certificates</strong></h2>
+<h2 id="gift-heading"><strong>Little Expressions Gift Certificates</strong></h2><p><a class="btn outline" href="/little-expressions/redeem/">Redeem a gift certificate</a></p>
 <p class="gift-lead">A <strong>Little Expressions</strong> gift certificate becomes a portrait they’ll treasure long after this stage has passed.<br/>For the grandparents who never get enough of those faces. For the parent who wishes time would slow down, just a little.</p>
 </div>
 <div class="gift-how">
@@ -546,7 +546,7 @@ fbq('track','PageView');
 <h4>Your contact details</h4><label for="gift-buyer">Full name</label><input autocomplete="name" id="gift-buyer" maxlength="150" name="name" required=""/>
 <label for="gift-email">Email address</label><input autocomplete="email" id="gift-email" maxlength="254" name="email" required="" type="email"/>
 <p class="small">We’ll use this email to deliver your certificate and contact you about your order.</p>
-<h4>Gift certificate delivery</h4><p>Digital delivery is included. Prefer something to unwrap?</p>
+<h4>Make it personal</h4><label for="gift-design">Certificate design</label><select id="gift-design"><option value="christmas">Christmas — with a letter from Santa</option><option value="classic">Classic — for any occasion</option></select><label for="gift-recipient">To (optional)</label><input id="gift-recipient" maxlength="150"/><label for="gift-from">From (optional)</label><input id="gift-from" maxlength="150"/><p class="small">Ordering for Christmas? Order by December 15 for printed Christmas delivery. Questions or phone orders? <a class="family-inline-link" href="tel:+15129213182">512-921-3182</a>.</p><h4>Gift certificate delivery</h4><p>Digital delivery is included. Prefer something to unwrap?</p>
 <label class="gift-check"><input id="gift-printed" type="checkbox"/> I'd like a printed gift certificate mailed to me.</label>
 <fieldset disabled="" hidden="" id="gift-address"><legend>Mailing address (United States)</legend>
 <label for="ship-name">Full name</label><input autocomplete="shipping name" id="ship-name" required=""/>
@@ -663,7 +663,7 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
     const together=siblingOptionsVisible && portraitType.value==='together';
     const count=together?1:requestedCount;
     document.querySelector('label[for="children-count"]').textContent='NUMBER OF CHILDREN';
-    document.getElementById('booking-sibling-note').textContent=together?'One collection covers sibling portraits together only. Select “Siblings together only” in the Calendly booking form.':requestedCount>1?'One collection per child; sibling portraits together are included at no extra charge.':'One collection includes your child’s individual portraits. You can also choose siblings together only at checkout.';
+    document.getElementById('booking-sibling-note').textContent=together?'One collection covers sibling portraits together only. We will arrange a shared portrait appointment.':requestedCount>1?'One collection per child; sibling portraits together are included at no extra charge.':'One collection includes your child’s individual portraits. You can also choose siblings together only at checkout.';
     document.getElementById('total').textContent=money(cardTotal(p.base,count))+' estimated card total';
     let url=null;
     try {const candidate=new URL(((window.LITTLE_EXPRESSIONS_BOOKING||{})[select.value]||[])[count-1]);if(candidate.protocol==='https:' && candidate.hostname==='calendly.com' && candidate.pathname.split('/').filter(Boolean).length>=2)url=candidate.href;}catch{}
@@ -673,9 +673,9 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
     if(count>1){const subject=encodeURIComponent('Little Expressions—'+count+' children');const body=encodeURIComponent('Hi Tanya and Arlen,\n\nI would like to book '+count+' children for Little Expressions ('+p.name+' for each child). Could you help arrange consecutive sessions?\n\nChildren’s names and ages:\nPreferred dates:\n\nThank you!');siblingLink.href='https://nydamphoto.com/?service=Little%20Expressions#contact';}
     document.getElementById("enquire").hidden = !publicBookingOpen || Boolean(url);
     const checkout=document.getElementById('checkout');checkout.hidden=!url;
-    if(url)checkout.href=url;else checkout.removeAttribute('href');
+    checkout.hidden=false;checkout.href='/little-expressions/book/?collection='+encodeURIComponent(select.value)+'&children='+requestedCount+'&portrait='+encodeURIComponent(portraitType.value);checkout.textContent='Request your appointment';
     document.getElementById('booking-state').replaceChildren();
-    const strong=document.createElement('strong');strong.textContent=url?'Choose your appointment':'Let us help you find a date.';
+    const strong=document.createElement('strong');strong.textContent='Let us help you find a date.';
     if(!url) document.getElementById('booking-state').append(strong,document.createTextNode('Prefer a particular date? Send us a note below.'));
     const subject=encodeURIComponent('Little Expressions—'+p.name+'—upcoming dates');
     const body=encodeURIComponent('Hi Arlen and Tanya,\n\nI’m interested in Little Expressions ('+p.name+'). Could you share the next session dates and location?\n\nThank you!');
@@ -705,7 +705,6 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
   }));
   document.getElementById('booking-payment-close').addEventListener('click',()=>paymentDialog.close());
   paymentDialog.addEventListener('click',event=>{if(event.target===paymentDialog)paymentDialog.close();});
-  ['gift-card','gift-venmo'].forEach(id=>get(id).addEventListener('click',()=>{if(!orderSubmitted||get(id).hidden)return;if(typeof fbq==='function')fbq('track','InitiateCheckout',{currency:'USD',content_name:'Little Expressions gift certificate'});if(typeof gtag==='function')gtag('event','begin_checkout',{currency:'USD'});}));
   update();
 })();
 
@@ -720,10 +719,10 @@ menuToggle.addEventListener('click', () => {
 (() => {
   // Add verified live links and payee details here before enabling payments.
   const payment = {
-    stripe: {"mini": "https://buy.stripe.com/00wfZi2mze4h1zj8WLdjO05", "signature": "https://buy.stripe.com/eVq7sMgdpf8l7XHa0PdjO06", "all": "https://buy.stripe.com/eVqdRa3qDd0d91Lc8XdjO07"},
     venmoUrl: 'https://account.venmo.com/u/nydamphotographyllc',
     zelle: {recipient: 'nydamphotography'}
   };
+  const api = 'https://le-gift-certificates.tatiana-nydam.workers.dev';
   const collections = {
     mini: ['Mini', 17500, 19523],
     signature: ['Signature', 24900, 27766],
@@ -739,10 +738,10 @@ menuToggle.addEventListener('click', () => {
   let selected = 'signature';
   let method = 'zelle';
   const printed=get('gift-printed'), address=get('gift-address'), delivery=get('gift-delivery-form');
-  let orderSubmitted=false, sending=false, orderId='';
+  let orderSubmitted=false, sending=false, orderId='', checkoutUrl='';
   const submit=get('gift-submit'), status=get('gift-delivery-status');
-  const controls=[...delivery.querySelectorAll('input'),giftChildren,experience,get('gift-accept'),...document.querySelectorAll('[data-gift-method]')];
-  function resetDelivery(){if(sending)return;orderSubmitted=false;orderId='';status.textContent='';update();}
+  const controls=[...delivery.querySelectorAll('input,select'),giftChildren,experience,get('gift-accept'),...document.querySelectorAll('[data-gift-method]')];
+  function resetDelivery(){if(sending)return;orderSubmitted=false;orderId='';checkoutUrl='';status.textContent='';update();}
   printed.addEventListener('change',()=>{address.hidden=!printed.checked;address.disabled=!printed.checked;resetDelivery();});
   delivery.addEventListener('input',resetDelivery);
   get('gift-accept').addEventListener('change',resetDelivery);
@@ -752,14 +751,23 @@ menuToggle.addEventListener('click', () => {
     if(printed.checked && [...address.querySelectorAll('[required]')].some(el=>!el.value.trim())){status.textContent='Please complete your mailing address.';return;}
     const count=Number(giftChildren.value), together=count>1&&experience.value==='together', quantity=together?1:count;
     orderId='LE-'+(globalThis.crypto?.randomUUID?.()||Date.now().toString(36)).slice(0,8).toUpperCase();
-    const data={_subject:'Little Expressions gift certificate order '+orderId,order_id:orderId,name:get('gift-buyer').value.trim(),email:get('gift-email').value.trim(),collection:collections[selected][0],children:count,quantity,portrait_experience:count===1?'Individual':together?'Siblings together only':'Individual + siblings together',delivery:printed.checked?'Printed + digital':'Digital',payment_method:method,total:get('gift-total').textContent,payment_status:'Pending — verify payment before issuing certificate',terms_accepted:'Yes'};
+    const data={_subject:'Little Expressions gift certificate order '+orderId,order_id:orderId,name:get('gift-buyer').value.trim(),email:get('gift-email').value.trim(),collection:collections[selected][0],children:count,quantity,portrait_experience:count===1?'Individual':together?'Siblings together only':'Individual + siblings together',delivery:printed.checked?'Printed + digital':'Digital',payment_method:method,total:get('gift-total').textContent,payment_status:'Pending — verify payment before issuing certificate',terms_accepted:'Yes',certificate_design:get('gift-design').value,recipient_name:get('gift-recipient').value.trim(),gift_from:get('gift-from').value.trim()};
     if(printed.checked)Object.assign(data,{shipping_name:get('ship-name').value.trim(),shipping_street:get('ship-street').value.trim(),shipping_unit:get('ship-unit').value.trim(),shipping_city:get('ship-city').value.trim(),shipping_state:get('ship-state').value.trim(),shipping_zip:get('ship-zip').value.trim(),shipping_country:'United States'});
     sending=true;submit.disabled=true;controls.forEach(el=>el.disabled=true);status.textContent='Submitting your order…';
     try{
+      if(method==='card'){
+        const payload={collection:selected,children_count:count,portrait_type:together?'together':'individual',payment_method:'card',buyer_name:data.name,buyer_email:data.email,delivery_type:printed.checked?'printed':'digital',terms_accepted:true,certificate_design:data.certificate_design,recipient_name:data.recipient_name,gift_from:data.gift_from};
+        if(printed.checked)payload.shipping_address={name:data.shipping_name,street:data.shipping_street,unit:data.shipping_unit,city:data.shipping_city,state:data.shipping_state,zip:data.shipping_zip};
+        const response=await fetch(api+'/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+        const result=await response.json();
+        if(!response.ok)throw Error(result.error||'Checkout unavailable');
+        checkoutUrl=verifiedUrl(result.checkout_url,['checkout.stripe.com']);if(!checkoutUrl)throw Error('Invalid checkout link');
+        orderId=result.order_id;orderSubmitted=true;status.textContent='Your order is ready. Continue to secure card payment.';return;
+      }
       const response=await fetch(delivery.action,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify(data)});
       if(!response.ok)throw new Error('Submission failed');
       orderSubmitted=true;status.textContent='Order '+orderId+' received. Please complete payment below. Your certificate will be issued after payment is verified.';
-    }catch(error){status.textContent='We couldn’t confirm receipt of your order. Please try again. No payment has been taken on this page.';}
+    }catch(error){status.textContent='We couldn’t prepare your order. Please try again or call 512-921-3182. No payment has been taken on this page.';}
     finally{sending=false;controls.forEach(el=>el.disabled=false);address.disabled=!printed.checked;update();}
   });
 
@@ -795,13 +803,9 @@ menuToggle.addEventListener('click', () => {
       panel.textContent = 'Send ' + money(amount) + ' to @nydamphotographyllc (Nydam Photography LLC). Payment note: ' + note;
       const url = verifiedUrl(payment.venmoUrl,['venmo.com','www.venmo.com','account.venmo.com']);
       if(url) {venmoLink.href=url;venmoLink.hidden=false;}
-    } else if(quantity === 1) {
-      panel.textContent = 'Complete your gift securely by card. The payment provider confirms the final total.';
-      const url = verifiedUrl(payment.stripe[selected],['buy.stripe.com']);
-      if(url) {const checkoutUrl=new URL(url);checkoutUrl.searchParams.set('client_reference_id',orderId);checkoutUrl.searchParams.set('prefilled_email',get('gift-email').value.trim());card.href=checkoutUrl.href;card.hidden=false;}
     } else {
-      panel.textContent = 'For ' + quantity + ' individual collections, please contact us for a secure card payment link. The single-collection checkout does not automatically include multiple children.';
-      const a = document.createElement('a');a.className='btn outline';a.textContent='Request a card payment link ↗';a.href='mailto:arlen.nydam@gmail.com?subject='+encodeURIComponent('Little Expressions gift certificate—'+orderId+'—'+quantity+' '+name+' collections');panel.appendChild(document.createElement('br'));panel.appendChild(a);
+      panel.textContent='Complete your gift securely by card. Your certificate will be issued after payment is confirmed.';
+      if(checkoutUrl){card.href=checkoutUrl;card.hidden=false;}
     }
     get('gift-payment-status').hidden = true;
   }
@@ -813,6 +817,8 @@ menuToggle.addEventListener('click', () => {
   giftChildren.addEventListener('change',resetDelivery);
   experience.addEventListener('change',resetDelivery);
   document.querySelectorAll('[data-gift-method]').forEach(button=>button.addEventListener('click',()=>{method=button.dataset.giftMethod;resetDelivery();}));
+  get('gift-design').addEventListener('change',resetDelivery);
+  ['gift-card','gift-venmo'].forEach(id=>get(id).addEventListener('click',()=>{if(!orderSubmitted||get(id).hidden)return;if(typeof fbq==='function')fbq('track','InitiateCheckout',{currency:'USD',content_name:'Little Expressions gift certificate'});if(typeof gtag==='function')gtag('event','begin_checkout',{currency:'USD'});}));
   update();
 })();
 </script>
