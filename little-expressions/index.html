@@ -663,7 +663,7 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
     const together=siblingOptionsVisible && portraitType.value==='together';
     const count=together?1:requestedCount;
     document.querySelector('label[for="children-count"]').textContent='NUMBER OF CHILDREN';
-    document.getElementById('booking-sibling-note').textContent=together?'One collection covers sibling portraits together only. We will arrange a shared portrait appointment.':requestedCount>1?'One collection per child; sibling portraits together are included at no extra charge.':'One collection includes your child’s individual portraits. You can also choose siblings together only at checkout.';
+    document.getElementById('booking-sibling-note').textContent=together?'One collection covers sibling portraits together only. Select “Siblings together only” in the Calendly booking form.':requestedCount>1?'One collection per child; sibling portraits together are included at no extra charge.':'One collection includes your child’s individual portraits. You can also choose siblings together only at checkout.';
     document.getElementById('total').textContent=money(cardTotal(p.base,count))+' estimated card total';
     let url=null;
     try {const candidate=new URL(((window.LITTLE_EXPRESSIONS_BOOKING||{})[select.value]||[])[count-1]);if(candidate.protocol==='https:' && candidate.hostname==='calendly.com' && candidate.pathname.split('/').filter(Boolean).length>=2)url=candidate.href;}catch{}
@@ -673,9 +673,9 @@ window.LITTLE_EXPRESSIONS_BOOKING = {
     if(count>1){const subject=encodeURIComponent('Little Expressions—'+count+' children');const body=encodeURIComponent('Hi Tanya and Arlen,\n\nI would like to book '+count+' children for Little Expressions ('+p.name+' for each child). Could you help arrange consecutive sessions?\n\nChildren’s names and ages:\nPreferred dates:\n\nThank you!');siblingLink.href='https://nydamphoto.com/?service=Little%20Expressions#contact';}
     document.getElementById("enquire").hidden = !publicBookingOpen || Boolean(url);
     const checkout=document.getElementById('checkout');checkout.hidden=!url;
-    checkout.hidden=false;checkout.href='/little-expressions/book/?collection='+encodeURIComponent(select.value)+'&children='+requestedCount+'&portrait='+encodeURIComponent(portraitType.value);checkout.textContent='Request your appointment';
+    if(url)checkout.href=url;else checkout.removeAttribute('href');
     document.getElementById('booking-state').replaceChildren();
-    const strong=document.createElement('strong');strong.textContent='Let us help you find a date.';
+    const strong=document.createElement('strong');strong.textContent=url?'Choose your appointment':'Let us help you find a date.';
     if(!url) document.getElementById('booking-state').append(strong,document.createTextNode('Prefer a particular date? Send us a note below.'));
     const subject=encodeURIComponent('Little Expressions—'+p.name+'—upcoming dates');
     const body=encodeURIComponent('Hi Arlen and Tanya,\n\nI’m interested in Little Expressions ('+p.name+'). Could you share the next session dates and location?\n\nThank you!');
