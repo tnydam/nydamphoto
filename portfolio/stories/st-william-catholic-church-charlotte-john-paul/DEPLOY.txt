@@ -1,0 +1,2 @@
+Upload index.html and images/ to https://nydamphoto.com/portfolio/stories/st-william-catholic-church-charlotte-john-paul/
+Merge image-sitemap.xml into the site sitemap index or submit its deployed URL in Search Console. Add links from wedding portfolio and Catholic photography. Keep existing image URLs if already published. Exact GPS and reception venue not verified; no invented coordinates. XMP and EXIF copyright embedded; church location in XMP for church images. No publication date invented. Verify live links, mobile layout and indexing after deployment.
