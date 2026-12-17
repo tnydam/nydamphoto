@@ -1,0 +1,1 @@
+Merge venues/ into repository. Replace index.html; add images file and image-sitemap.xml. Existing root images remain referenced. Dynamic engine not connected: worker and schema needed. Existing guide links retained; St William links directly to published story. Submit image sitemap in Search Console after deployment. No other pages changed.
