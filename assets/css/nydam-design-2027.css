@@ -1,0 +1,53 @@
+/* Nydam Photography — approved 2027 editorial foundation.
+   Opt in with .np-design on the page body; legacy pages remain unaffected. */
+.np-design {
+  --np-ivory: #F7F4ED; --np-gold: #92764D; --np-ink: #292723;
+  --np-green: #354438; --np-warm: #E8DFCD; --np-line: #D6D0C3; --np-muted: #5F5B53;
+  --np-serif: "Cormorant Garamond", Georgia, serif;
+  --np-sans: Jost, Arial, sans-serif;
+  --np-logo: Cinzel, Georgia, serif;
+  --np-wrap: 1400px; --np-gutter: clamp(22px,5.1vw,84px);
+  --np-section-space: clamp(52px,8vw,120px);
+  background:var(--np-ivory);color:var(--np-ink);
+  font:400 16px/1.6 var(--np-sans);margin:0;
+}
+.np-design *, .np-design *::before, .np-design *::after {box-sizing:border-box}
+.np-design .np-wrap{max-width:var(--np-wrap);margin-inline:auto;padding-inline:var(--np-gutter)}
+.np-design .np-section{padding-block:var(--np-section-space)}
+.np-design .np-rule{border-top:1px solid var(--np-line)}
+.np-design .np-h1,.np-design .np-h2,.np-design .np-h3{font-family:var(--np-serif);font-weight:500;line-height:1.05;margin:0;letter-spacing:-.018em}
+.np-design .np-h1{font-size:clamp(44px,5vw,82px)}
+.np-design .np-h2{font-size:clamp(38px,4.6vw,66px)}
+.np-design .np-h3{font-size:clamp(27px,2.7vw,38px);line-height:1.15}
+.np-design .np-h1 em,.np-design .np-h2 em{color:var(--np-green);font-weight:400}
+.np-design .np-label{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--np-muted);font-weight:500;margin:0 0 16px}
+.np-design .np-lead{font-size:clamp(16px,1.4vw,19px);line-height:1.55;max-width:45ch;margin:20px 0 0}
+.np-design .np-hero{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(30px,5vw,80px);align-items:center;padding-block:clamp(34px,5vw,76px)}
+.np-design .np-heading{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:end;margin-bottom:32px}
+.np-design .np-heading p{color:var(--np-muted);margin:0}
+.np-design .np-figure{margin:0;min-width:0}
+.np-design .np-figure img{display:block;width:100%;height:auto;object-fit:contain}
+.np-design .np-figure figcaption{font-size:12px;color:var(--np-muted);margin-top:8px}
+.np-design .np-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px) clamp(30px,6vw,88px)}
+.np-design .np-feature{border-top:1px solid var(--np-line);padding:24px 0 0;min-width:0}
+.np-design .np-feature p{max-width:65ch;margin:12px 0 0}
+.np-design .np-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:24px}
+.np-design .np-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;gap:8px;padding:13px 21px;border:1px solid var(--np-ink);color:var(--np-ink);background:transparent;font:500 14px/1.3 var(--np-sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.np-design .np-button--primary{background:var(--np-ink);color:var(--np-ivory)}
+.np-design .np-button--primary:hover{background:var(--np-green);border-color:var(--np-green)}
+.np-design .np-link{color:var(--np-ink);text-decoration:underline;text-decoration-color:var(--np-gold);text-underline-offset:5px;font-weight:500}
+.np-design :focus-visible{outline:2px solid var(--np-gold);outline-offset:4px}
+.np-design .np-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:26px;border-block:1px solid var(--np-line)}
+.np-design .np-proof strong{display:block;font:500 clamp(30px,3vw,45px)/1.1 var(--np-serif);color:var(--np-green)}
+.np-design .np-proof span{display:block;font-size:13px;margin-top:6px}
+.np-design .np-quiz-progress{display:flex;gap:6px}
+.np-design .np-quiz-progress span{flex:1;height:2px;background:var(--np-line)}
+.np-design .np-quiz-progress .is-filled{background:var(--np-gold)}
+.np-design [hidden]{display:none!important}
+@media(max-width:850px){
+ .np-design .np-hero,.np-design .np-heading,.np-design .np-grid{grid-template-columns:1fr;gap:26px}
+ .np-design .np-h1{font-size:clamp(40px,10vw,72px)}
+ .np-design .np-proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:380px){.np-design .np-button{padding-inline:14px}.np-design .np-proof strong{font-size:29px}}
+@media(prefers-reduced-motion:reduce){.np-design *, .np-design *::before,.np-design *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
