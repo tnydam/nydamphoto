@@ -352,4 +352,10 @@
     <loc>https://nydamphoto.com/weddings/portfolio/</loc>
     <lastmod>2026-11</lastmod>
   </url>
+  <url>
+    <loc>https://nydamphoto.com/portfolio/stories/bryn-2027-hutto/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

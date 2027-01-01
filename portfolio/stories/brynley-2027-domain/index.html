@@ -208,6 +208,28 @@
   }
   @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style>
+<style id="senior-native-photo-layout">
+
+.senior-photo{display:block;min-width:0;color:inherit;text-decoration:none;cursor:zoom-in}
+.senior-photo:focus-visible{outline:2px solid #92764d;outline-offset:4px}
+.chapter-grid{align-items:start}
+.chapter-grid>a.senior-photo.landscape{grid-column:span 2}
+.s-hero>a.senior-photo{min-width:0;grid-column:auto}
+.s-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;max-width:1240px;padding:28px;margin:auto;min-height:0;background:var(--ivory);overflow:visible}
+.s-hero::after{display:none}
+.s-hero-inner{color:var(--dark);padding:20px;min-width:0}
+.s-hero h1,.s-hero p{color:var(--dark);text-shadow:none}
+.s-hero .eyebrow{color:#95651d}
+.senior-photo img,.related-card-img img{position:static!important;inset:auto!important;display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;transform:none!important;}.related-card-img{height:auto!important;min-height:0!important;aspect-ratio:auto!important;overflow:visible!important;align-self:start;}@media(max-width:760px){
+
+.s-hero{grid-template-columns:minmax(0,1fr);padding:16px 20px 28px;gap:16px}
+.s-hero-inner{padding:12px 0}
+.chapter-grid{grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;align-items:start;gap:12px}
+.chapter-grid>a.senior-photo.landscape{grid-column:auto}
+.s-hero h1{white-space:normal}
+
+}
+</style>
 </head>
 
 <body>
@@ -236,7 +258,7 @@
 
 <!-- HERO -->
 <section class="s-hero" aria-label="Brynley's senior portrait session">
-  <img src="/portfolio/stories/brynley-2027-domain/hero.jpg" alt="Brynley, Class of 2027 senior portraits at The Domain, Austin" loading="eager">
+  <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/hero.jpg" aria-label="View full photograph: Brynley, Class of 2027 senior portraits at The Domain, Austin"><img src="/portfolio/stories/brynley-2027-domain/hero.jpg" alt="Brynley, Class of 2027 senior portraits at The Domain, Austin" loading="eager"></a>
   <div class="s-hero-inner">
     <span class="eyebrow">Senior Portrait Story · Austin, Texas</span>
     <h1>Brynley: Class of 2027 at The Domain</h1>
@@ -286,12 +308,12 @@
       <p>The first frames of any session are about ease, not perfection — settling in, finding a rhythm, and letting the stiffness fall away before the real portraits begin.</p>
     </div>
     <div class="chapter-grid">
-      <img src="/portfolio/stories/brynley-2027-domain/starting-01.jpg" alt="Brynley settling into her senior portrait session at The Domain" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/starting-02.jpg" alt="Early candid moment, Class of 2027 senior portraits" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/starting-03.jpg" alt="Brynley laughing at the start of her senior session" loading="lazy">
-      <img class="landscape" src="/portfolio/stories/brynley-2027-domain/starting-04.jpg" alt="Senior portrait session beginning at The Domain, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/starting-05.jpg" alt="Relaxed first portraits, Austin senior session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/starting-06.jpg" alt="Brynley finding her ease at the start of the session" loading="lazy">
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/starting-01.jpg" aria-label="View full photograph: Brynley settling into her senior portrait session at The Domain"><img src="/portfolio/stories/brynley-2027-domain/starting-01.jpg" alt="Brynley settling into her senior portrait session at The Domain" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/starting-02.jpg" aria-label="View full photograph: Early candid moment, Class of 2027 senior portraits"><img src="/portfolio/stories/brynley-2027-domain/starting-02.jpg" alt="Early candid moment, Class of 2027 senior portraits" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/starting-03.jpg" aria-label="View full photograph: Brynley laughing at the start of her senior session"><img src="/portfolio/stories/brynley-2027-domain/starting-03.jpg" alt="Brynley laughing at the start of her senior session" loading="lazy"></a>
+      <a class="senior-photo landscape" href="/portfolio/stories/brynley-2027-domain/starting-04.jpg" aria-label="View full photograph: Senior portrait session beginning at The Domain, Austin"><img class="landscape" src="/portfolio/stories/brynley-2027-domain/starting-04.jpg" alt="Senior portrait session beginning at The Domain, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/starting-05.jpg" aria-label="View full photograph: Relaxed first portraits, Austin senior session"><img src="/portfolio/stories/brynley-2027-domain/starting-05.jpg" alt="Relaxed first portraits, Austin senior session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/starting-06.jpg" aria-label="View full photograph: Brynley finding her ease at the start of the session"><img src="/portfolio/stories/brynley-2027-domain/starting-06.jpg" alt="Brynley finding her ease at the start of the session" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -304,14 +326,14 @@
       <p>The fashion-magazine feel of the session — crossing the street with intention, city movement, and Vogue-style posing that gave the whole session its editorial backbone.</p>
     </div>
     <div class="chapter-grid">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-01.jpg" alt="Brynley crossing the street, Vogue-style senior portrait at The Domain" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-02.jpg" alt="Editorial senior portrait, The Domain, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-03.jpg" alt="Fashion-inspired senior portrait pose" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-04.jpg" alt="City movement, Class of 2027 senior portraits" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-05.jpg" alt="Editorial senior session, street crossing at The Domain" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-06.jpg" alt="Confident senior portrait pose, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-07.jpg" alt="Brynley posing like a fashion model at The Domain" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/editorial-08.jpg" alt="Editorial senior portrait, Austin, Texas" loading="lazy">
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-01.jpg" aria-label="View full photograph: Brynley crossing the street, Vogue-style senior portrait at The Domain"><img src="/portfolio/stories/brynley-2027-domain/editorial-01.jpg" alt="Brynley crossing the street, Vogue-style senior portrait at The Domain" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-02.jpg" aria-label="View full photograph: Editorial senior portrait, The Domain, Austin"><img src="/portfolio/stories/brynley-2027-domain/editorial-02.jpg" alt="Editorial senior portrait, The Domain, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-03.jpg" aria-label="View full photograph: Fashion-inspired senior portrait pose"><img src="/portfolio/stories/brynley-2027-domain/editorial-03.jpg" alt="Fashion-inspired senior portrait pose" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-04.jpg" aria-label="View full photograph: City movement, Class of 2027 senior portraits"><img src="/portfolio/stories/brynley-2027-domain/editorial-04.jpg" alt="City movement, Class of 2027 senior portraits" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-05.jpg" aria-label="View full photograph: Editorial senior session, street crossing at The Domain"><img src="/portfolio/stories/brynley-2027-domain/editorial-05.jpg" alt="Editorial senior session, street crossing at The Domain" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-06.jpg" aria-label="View full photograph: Confident senior portrait pose, Austin"><img src="/portfolio/stories/brynley-2027-domain/editorial-06.jpg" alt="Confident senior portrait pose, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-07.jpg" aria-label="View full photograph: Brynley posing like a fashion model at The Domain"><img src="/portfolio/stories/brynley-2027-domain/editorial-07.jpg" alt="Brynley posing like a fashion model at The Domain" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/editorial-08.jpg" aria-label="View full photograph: Editorial senior portrait, Austin, Texas"><img src="/portfolio/stories/brynley-2027-domain/editorial-08.jpg" alt="Editorial senior portrait, Austin, Texas" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -324,14 +346,14 @@
       <p>Brynley's love of dance, brought into the session itself — putting on her dancing shoes, wearing them, and letting real movement shape the portraits.</p>
     </div>
     <div class="chapter-grid">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-01.jpg" alt="Brynley putting on her dancing shoes during her senior session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-02.jpg" alt="Dance-inspired senior portrait, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-03.jpg" alt="Brynley wearing her dancing shoes, Class of 2027 portraits" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-04.jpg" alt="Movement portrait, dance-inspired senior session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-05.jpg" alt="Brynley mid-movement, dance-inspired senior portrait" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-06.jpg" alt="Pointe shoes detail, senior portrait session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-07.jpg" alt="Dance-inspired portrait at The Domain, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/dance-08.jpg" alt="Brynley's senior portraits, dance movement detail" loading="lazy">
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-01.jpg" aria-label="View full photograph: Brynley putting on her dancing shoes during her senior session"><img src="/portfolio/stories/brynley-2027-domain/dance-01.jpg" alt="Brynley putting on her dancing shoes during her senior session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-02.jpg" aria-label="View full photograph: Dance-inspired senior portrait, Austin"><img src="/portfolio/stories/brynley-2027-domain/dance-02.jpg" alt="Dance-inspired senior portrait, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-03.jpg" aria-label="View full photograph: Brynley wearing her dancing shoes, Class of 2027 portraits"><img src="/portfolio/stories/brynley-2027-domain/dance-03.jpg" alt="Brynley wearing her dancing shoes, Class of 2027 portraits" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-04.jpg" aria-label="View full photograph: Movement portrait, dance-inspired senior session"><img src="/portfolio/stories/brynley-2027-domain/dance-04.jpg" alt="Movement portrait, dance-inspired senior session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-05.jpg" aria-label="View full photograph: Brynley mid-movement, dance-inspired senior portrait"><img src="/portfolio/stories/brynley-2027-domain/dance-05.jpg" alt="Brynley mid-movement, dance-inspired senior portrait" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-06.jpg" aria-label="View full photograph: Pointe shoes detail, senior portrait session"><img src="/portfolio/stories/brynley-2027-domain/dance-06.jpg" alt="Pointe shoes detail, senior portrait session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-07.jpg" aria-label="View full photograph: Dance-inspired portrait at The Domain, Austin"><img src="/portfolio/stories/brynley-2027-domain/dance-07.jpg" alt="Dance-inspired portrait at The Domain, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/dance-08.jpg" aria-label="View full photograph: Brynley&#x27;s senior portraits, dance movement detail"><img src="/portfolio/stories/brynley-2027-domain/dance-08.jpg" alt="Brynley's senior portraits, dance movement detail" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -344,12 +366,12 @@
       <p>A wall of green leaves gave this part of the session its own color and texture — Vogue-style portraits with a quieter, more confident register.</p>
     </div>
     <div class="chapter-grid">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-01.jpg" alt="Brynley's senior portrait against the green leaves wall at The Domain" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-02.jpg" alt="Editorial senior portrait, green wall, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-03.jpg" alt="Confident senior portrait against greenery" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-04.jpg" alt="Class of 2027 senior portrait, green wall backdrop" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-05.jpg" alt="Vogue-style senior portrait, The Domain, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/green-wall-06.jpg" alt="Brynley's senior session, green leaves wall portrait" loading="lazy">
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-01.jpg" aria-label="View full photograph: Brynley&#x27;s senior portrait against the green leaves wall at The Domain"><img src="/portfolio/stories/brynley-2027-domain/green-wall-01.jpg" alt="Brynley's senior portrait against the green leaves wall at The Domain" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-02.jpg" aria-label="View full photograph: Editorial senior portrait, green wall, Austin"><img src="/portfolio/stories/brynley-2027-domain/green-wall-02.jpg" alt="Editorial senior portrait, green wall, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-03.jpg" aria-label="View full photograph: Confident senior portrait against greenery"><img src="/portfolio/stories/brynley-2027-domain/green-wall-03.jpg" alt="Confident senior portrait against greenery" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-04.jpg" aria-label="View full photograph: Class of 2027 senior portrait, green wall backdrop"><img src="/portfolio/stories/brynley-2027-domain/green-wall-04.jpg" alt="Class of 2027 senior portrait, green wall backdrop" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-05.jpg" aria-label="View full photograph: Vogue-style senior portrait, The Domain, Austin"><img src="/portfolio/stories/brynley-2027-domain/green-wall-05.jpg" alt="Vogue-style senior portrait, The Domain, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/green-wall-06.jpg" aria-label="View full photograph: Brynley&#x27;s senior session, green leaves wall portrait"><img src="/portfolio/stories/brynley-2027-domain/green-wall-06.jpg" alt="Brynley's senior session, green leaves wall portrait" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -362,14 +384,14 @@
       <p>The closing chapter — closeups, a quiet moment sitting with her shoes and pointe shoes beside her, and the softer portraits that became the favorites of the day.</p>
     </div>
     <div class="chapter-grid">
-      <img class="landscape" src="/portfolio/stories/brynley-2027-domain/favorites-01.jpg" alt="Brynley sitting with her shoes and pointe shoes beside her" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-02.jpg" alt="Quiet closeup, senior portrait session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-03.jpg" alt="Softer senior portrait, Class of 2027, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-04.jpg" alt="Brynley's senior portrait closeup, The Domain" loading="lazy">
-      <img class="landscape" src="/portfolio/stories/brynley-2027-domain/favorites-05.jpg" alt="Final favorite, senior portrait session" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-06.jpg" alt="Quiet senior portrait moment, Austin" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-07.jpg" alt="Senior session closeup, Class of 2027" loading="lazy">
-      <img src="/portfolio/stories/brynley-2027-domain/favorites-08.jpg" alt="Brynley's final senior portrait favorites, The Domain" loading="lazy">
+      <a class="senior-photo landscape" href="/portfolio/stories/brynley-2027-domain/favorites-01.jpg" aria-label="View full photograph: Brynley sitting with her shoes and pointe shoes beside her"><img class="landscape" src="/portfolio/stories/brynley-2027-domain/favorites-01.jpg" alt="Brynley sitting with her shoes and pointe shoes beside her" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-02.jpg" aria-label="View full photograph: Quiet closeup, senior portrait session"><img src="/portfolio/stories/brynley-2027-domain/favorites-02.jpg" alt="Quiet closeup, senior portrait session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-03.jpg" aria-label="View full photograph: Softer senior portrait, Class of 2027, Austin"><img src="/portfolio/stories/brynley-2027-domain/favorites-03.jpg" alt="Softer senior portrait, Class of 2027, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-04.jpg" aria-label="View full photograph: Brynley&#x27;s senior portrait closeup, The Domain"><img src="/portfolio/stories/brynley-2027-domain/favorites-04.jpg" alt="Brynley's senior portrait closeup, The Domain" loading="lazy"></a>
+      <a class="senior-photo landscape" href="/portfolio/stories/brynley-2027-domain/favorites-05.jpg" aria-label="View full photograph: Final favorite, senior portrait session"><img class="landscape" src="/portfolio/stories/brynley-2027-domain/favorites-05.jpg" alt="Final favorite, senior portrait session" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-06.jpg" aria-label="View full photograph: Quiet senior portrait moment, Austin"><img src="/portfolio/stories/brynley-2027-domain/favorites-06.jpg" alt="Quiet senior portrait moment, Austin" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-07.jpg" aria-label="View full photograph: Senior session closeup, Class of 2027"><img src="/portfolio/stories/brynley-2027-domain/favorites-07.jpg" alt="Senior session closeup, Class of 2027" loading="lazy"></a>
+      <a class="senior-photo" href="/portfolio/stories/brynley-2027-domain/favorites-08.jpg" aria-label="View full photograph: Brynley&#x27;s final senior portrait favorites, The Domain"><img src="/portfolio/stories/brynley-2027-domain/favorites-08.jpg" alt="Brynley's final senior portrait favorites, The Domain" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -554,3 +576,4 @@
 
 </body>
 </html>
+
