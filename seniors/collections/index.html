@@ -413,7 +413,7 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 @media(max-width:900px){.senior-cluster-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
 @media(max-width:540px){footer.senior-cluster-footer{padding:44px 0 28px}.senior-cluster-footer .senior-footer-wrap{padding:0 22px}.senior-cluster-footer .footer-grid{grid-template-columns:1fr;gap:26px;margin-bottom:30px}.senior-cluster-footer li a{display:inline-block;padding:4px 0}.senior-cluster-footer .footer-bottom{padding-top:20px}.senior-cluster-footer .f-logo{font-size:20px}}
 </style>
-</head>
+<style id="collections-final-layout">.c-hero{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,60px);max-width:1200px;margin:0 auto;padding:32px 28px 48px!important;background:var(--ivory);color:var(--dark);text-align:left}.c-hero>img{width:100%!important;height:auto!important;max-height:460px!important;object-fit:contain!important}.c-hero .wrap{width:100%;min-width:0;padding:0!important}.c-hero h1,.c-hero p,.c-hero .eyebrow,.c-hero-micro{color:var(--dark);text-shadow:none}.c-hero .btn-outline{color:var(--dark);border-color:var(--dark)}.c-hero-ctas{justify-content:flex-start}.coll-block{scroll-margin-top:24px;min-width:0}.colls-grid{align-items:start}.coll-img img{width:100%!important;height:auto!important;object-fit:contain!important}@media(max-width:760px){.c-hero{grid-template-columns:minmax(0,1fr);padding:20px 20px 32px!important;text-align:center;gap:20px}.c-hero>img{max-height:300px!important}.c-hero-ctas{justify-content:center}.c-hero .wrap{max-width:100%}} </style></head>
 <body>
 <header class="site-header">
 <div class="wrap nav">
@@ -779,6 +779,6 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
     a.addEventListener('click',function(){document.getElementById('navlinks').classList.remove('open');});
   });
 </script>
-</body>
+<script>(()=>{const ids=['the-post','the-frame','the-cover-story','senior-year-story','collections'];const jump=()=>{const id=location.hash.slice(1);if(!ids.includes(id))return;const el=document.getElementById(id);if(el)el.scrollIntoView({block:'start',behavior:'instant'});};if(document.readyState==='complete')jump();else window.addEventListener('load',jump,{once:true});})();</script></body>
 </html>
 
