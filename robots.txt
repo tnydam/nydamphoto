@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://nydamphoto.com/sitemap.xml
+Sitemap: https://nydamphoto.com/image-sitemap.xml
