@@ -413,7 +413,7 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 @media(max-width:900px){.senior-cluster-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
 @media(max-width:540px){footer.senior-cluster-footer{padding:44px 0 28px}.senior-cluster-footer .senior-footer-wrap{padding:0 22px}.senior-cluster-footer .footer-grid{grid-template-columns:1fr;gap:26px;margin-bottom:30px}.senior-cluster-footer li a{display:inline-block;padding:4px 0}.senior-cluster-footer .footer-bottom{padding-top:20px}.senior-cluster-footer .f-logo{font-size:20px}}
 </style>
-<style id="collections-final-layout">.c-hero{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,60px);max-width:1200px;margin:0 auto;padding:32px 28px 48px!important;background:var(--ivory);color:var(--dark);text-align:left}.c-hero>img{width:100%!important;height:auto!important;max-height:460px!important;object-fit:contain!important}.c-hero .wrap{width:100%;min-width:0;padding:0!important}.c-hero h1,.c-hero p,.c-hero .eyebrow,.c-hero-micro{color:var(--dark);text-shadow:none}.c-hero .btn-outline{color:var(--dark);border-color:var(--dark)}.c-hero-ctas{justify-content:flex-start}.coll-block{scroll-margin-top:24px;min-width:0}.colls-grid{align-items:start}.coll-img img{width:100%!important;height:auto!important;object-fit:contain!important}@media(max-width:760px){.c-hero{grid-template-columns:minmax(0,1fr);padding:20px 20px 32px!important;text-align:center;gap:20px}.c-hero>img{max-height:300px!important}.c-hero-ctas{justify-content:center}.c-hero .wrap{max-width:100%}} </style></head>
+<style id="collections-final-layout">.c-hero{display:grid!important;position:relative;max-width:1440px;margin:auto;padding:0!important;overflow:hidden!important;background:#292723;text-align:center;align-items:center}.c-hero>img{grid-area:1/1;width:100%!important;height:auto!important;max-height:none!important;display:block!important;object-fit:contain!important}.c-hero::after{display:block!important;grid-area:1/1;position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,23,20,.83),rgba(25,23,20,.15));pointer-events:none}.c-hero .wrap{grid-area:1/1;z-index:2;max-width:620px;width:100%;margin:0 auto 0 0;padding:32px 48px!important;text-align:left}.c-hero h1{font-size:clamp(28px,3.6vw,48px);margin:12px 0}.c-hero p{font-style:normal;font-size:17px;margin:0 0 16px}.c-hero h1,.c-hero p,.c-hero .eyebrow,.c-hero-micro{color:#F7F4ED}.c-hero-ctas{justify-content:flex-start;margin:20px 0 10px}.colls-grid{align-items:stretch;gap:16px}.coll-block{min-width:0;display:flex;background:#F7F4ED;border:1px solid #E8DFCD;border-radius:4px;padding:20px 16px;scroll-margin-top:24px}.coll-block--flagship{border-color:#92764D}.coll-img{height:auto!important;aspect-ratio:2/3!important;display:flex;align-items:center;justify-content:center;background:transparent}.coll-img img{width:100%!important;height:100%!important;object-fit:contain!important}.coll-text{display:flex;flex-direction:column;flex:1;color:#292723}.coll-text h3{min-height:2.5em;margin:0 0 8px}.coll-price{display:block;margin:0 0 12px;color:#292723}.deliverable{min-height:150px}.deliverable strong{color:#92764D}.coll-cta{margin-top:auto}.glam-included{background:#E8DFCD;color:#292723}.section{padding-top:48px;padding-bottom:48px}.coll-disclosure{margin-bottom:16px}@media(max-width:760px){.c-hero{display:block!important}.c-hero::after{display:none!important}.c-hero .wrap{max-width:none;padding:24px 20px!important;text-align:center}.c-hero-ctas{justify-content:center}.coll-text h3,.deliverable{min-height:0}.coll-img{aspect-ratio:auto!important}.coll-img img{height:auto!important}.section{padding-top:32px;padding-bottom:32px}}</style></head>
 <body>
 <header class="site-header">
 <div class="wrap nav">
@@ -442,11 +442,11 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 <img alt="Senior portraits by Nydam Photography" loading="eager" src="/seniors-collections-hero.jpg"/>
 <div class="wrap">
 <span class="eyebrow">Senior Portrait Collections</span>
-<h1>Choose the Session That Fits Your Senior</h1>
-<p>Every senior is different, and so is what a family needs from a session — a quick, social-ready sitting, a fuller portrait story, or the whole senior year captured. Below, compare what's included in each so you can choose with confidence. Every collection includes edited digital images, with no required image purchase afterward. Pets and friends are always welcome, too.</p>
+<h1>Senior Portrait Collections in Austin, Texas</h1>
+<p>Beautiful portraits. Your personality. Your senior year.</p><p>From a single portrait session to a complete senior year story. Professionally edited photographs, personal printing rights, and an experience designed around you.</p>
 <div class="c-hero-ctas">
 <a class="btn btn-gold" href="/book/">Check Availability</a>
-<a class="btn btn-outline" href="/portfolio/stories/seniors/">See Senior Stories</a>
+<a class="btn btn-outline" href="#collections">Explore Collections</a>
 </div>
 <p class="c-hero-micro">Not sure yet? <a href="/seniors/">Explore Senior Portraits →</a></p>
 </div>
@@ -462,7 +462,7 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 <article class="coll-block" id="the-post">
 <div class="coll-img"><img alt="The Post senior portrait session by Nydam Photography" loading="lazy" src="/seniors-coll-essential.jpg"/></div>
 <div class="coll-text">
-<div class="coll-block-kicker">Simple. Stylish. Everything you need for beautiful senior portraits.</div>
+
 <h3>The Post</h3><span class="coll-price">$500 + tax</span><div class="deliverable"><strong>25</strong><span>Professionally edited, high-resolution photographs</span><small>Choose from approximately 50 curated images, or leave the selection to us.</small></div><p class="experience-label">Your portrait experience</p>
 <ul class="coll-bullets">
 <li>One thoughtfully planned location</li>
@@ -474,15 +474,15 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 <li>Personal printing rights</li>
 </ul><p class="session-estimate">Plan for approximately 1 hour.</p>
 
-<p class="coll-disclosure">The listed edited digital images are included. There are no required image purchases after your session. Albums, prints and wall art are optional.</p>
+
 <a class="btn btn-outline coll-cta" href="https://calendly.com/nydamphotography/senior-session-the-post-collection" rel="noopener" target="_blank">Book The Post — $500</a>
 </div>
 </article>
-<article class="coll-block coll-block--popular" id="the-frame">
-<div class="coll-block-float-badge">Most Chosen</div>
+<article class="coll-block" id="the-frame">
+
 <div class="coll-img"><img alt="The Frame senior portrait session by Nydam Photography" loading="lazy" src="/seniors-coll-signature.jpg"/></div>
-<div class="coll-text coll-text--dark">
-<div class="coll-block-kicker">More than social-ready favorites: a fuller portrait story with enough variety for announcements, wall art and the images your senior will want to share.</div>
+<div class="coll-text">
+
 <h3>The Frame</h3><span class="coll-price">$850 + tax</span><div class="deliverable"><strong>50</strong><span>Professionally edited, high-resolution photographs</span><small>Choose from approximately 100 curated images, or leave the selection to us.</small></div><p class="experience-label">Your portrait experience</p>
 <ul class="coll-bullets">
 <li>2–3 locations</li>
@@ -494,14 +494,14 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 <li>Private online gallery</li>
 </ul><p class="session-estimate">Plan for approximately 1.5–2 hours.</p>
 
-<p class="coll-disclosure">The listed edited digital images are included. There are no required image purchases after your session. Albums, prints and wall art are optional.</p>
+
 <a class="btn btn-outline coll-cta" href="https://calendly.com/nydamphotography/senior-session-the-frame-collection" rel="noopener" target="_blank">Book The Frame — $850</a>
 </div>
 </article>
 <article class="coll-block" id="the-cover-story">
 <div class="coll-img"><img alt="The Cover Story senior portrait experience by Nydam Photography" loading="lazy" src="/seniors-coll-allinclusive.jpg"/></div>
 <div class="coll-text">
-<div class="coll-block-kicker">Our signature senior experience. Every location, outfit and detail thoughtfully planned to create the widest variety of portraits within one beautifully cohesive session.</div>
+
 <h3>The Cover Story</h3><span class="coll-price">$1,195 + tax</span><div class="deliverable"><strong>65</strong><span>Professionally edited, high-resolution photographs</span><small>Choose from approximately 130 curated images, or leave the selection to us.</small></div><div class="glam-included"><strong>Professional Hair &amp; Makeup Included</strong><br>$195 value</div><p class="experience-label">Your portrait experience</p>
 <ul class="coll-bullets">
 
@@ -515,23 +515,22 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 <li>Optional print and album consultation</li>
 </ul><p class="session-estimate">Plan for approximately 2–3 hours, plus hair and makeup preparation.</p>
 
-<p class="coll-disclosure">The listed edited digital images are included. There are no required image purchases after your session. Albums, prints and wall art are optional.</p>
+
 <a class="btn btn-outline coll-cta" href="https://calendly.com/nydamphotography/senior-session-the-cover-story-collection" rel="noopener" target="_blank">Book The Cover Story — $1,195</a>
 </div>
 </article>
-<article class="coll-block coll-block--flagship">
+<article class="coll-block coll-block--flagship" id="senior-year-story">
 <div class="coll-img"><img alt="The Senior Year Story, a year-long senior photography experience by Nydam Photography" loading="lazy" src="/senior-team-hero.jpg"/></div>
 <div class="coll-text">
-<span class="coll-block-badge">Our Flagship Experience</span>
-<div class="coll-block-kicker">Not one photoshoot. Your senior year, beautifully captured as it unfolds.</div>
-<h3>The Senior Year Story</h3>
+
+
+<h3>The Senior Year Story</h3><span class="coll-price">$1,650 + tax</span><div class="deliverable"><strong>4</strong><span>Photography sessions</span><small>Fall · Winter · Spring · Senior Finale</small></div><div class="glam-included"><strong>Complete Cover Story finale</strong><br>65 edited portraits and professional hair &amp; makeup</div>
 <ul class="coll-bullets">
 <li>Three real moments — fall, winter &amp; spring</li>
 <li>Football, dance, theater, band, prom, graduation, and more</li>
 <li>Plus the complete Cover Story finale</li>
 <li>Not a single sitting — the whole senior year</li>
 </ul>
-<span class="coll-price">$1,650 + tax</span>
 <p class="coll-disclosure">Reserve with a 30% retainer. A personalized printed magazine is included.</p>
 <a class="btn btn-gold coll-cta" href="/senior-team/">Explore The Senior Year Story →</a>
 </div>
@@ -539,7 +538,7 @@ footer.senior-cluster-footer{background:#171310;color:#CFC4B2;padding:72px 0 36p
 </div>
 </div>
 </section>
-<section class="section decide"><div class="wrap"><div class="section-head"><h2>Beautiful portraits. Effortless experience.</h2><p>Choose your favorites from a thoughtfully curated gallery, or leave the selection to us at no extra charge. Every collection includes personal printing rights.</p></div></div></section>
+<section class="section decide"><div class="wrap"><div class="section-head"><h2>Beautiful portraits. Effortless experience.</h2><p>Choose your favorites from a thoughtfully curated gallery, or leave the selection to us at no extra charge. Every collection includes a private online gallery, personal printing rights and edited digital images. No required image purchases. Albums, prints and wall art are optional.</p></div></div></section>
 <!-- BEFORE YOU CHOOSE -->
 <section aria-labelledby="decide-h2" class="section decide">
 <div class="wrap">
